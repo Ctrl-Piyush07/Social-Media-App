@@ -1,0 +1,18 @@
+.app-layout {
+  display: flex;
+  align-items: flex-start;
+}
+
+.sidebar {
+  width: 180px;
+  min-height: 100vh;
+}
+
+.create-post {
+  margin: 20px;
+  width: 40rem;
+}
+
+.message {
+  margin: 20px;
+}
